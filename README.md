@@ -1,5 +1,5 @@
 # echo-chan
-## What is ECH0-CHAN?
+### What is ECH0-CHAN?
 Echo is my TV head project! Its built to have modular EVA foam hair to be used for different cosplays, but just to actually make the head, I will make it based off GUMI Megpoid 
 
 ## Copyright: © INTERNET Co., Ltd. 
