@@ -20,27 +20,9 @@ Echo is my TV head project! It's built to have modular EVA foam hair to be used 
 In more technical terms, The main head features a 64x32 3mm pitch HUB75 board connected to a Waveshare ESP32-S3 to change the displayed RGB LED face based on vocal volume and head tilt. It's also wirelessly connected to a glove using ESP-NOW to take input. The glove features an ESP32-C3-Zero-M which takes input from flex sensors making gestures, and buttons for emotes (which is a gif that will play on the MATRIX HUB75 along with a voiceline). the glove will have a 3v haptic coin vibrator to confirm if a gesture worked, and a mini 0.96 inch OLED screen to display the status, such as the display and battery status.
 
 ## Why did I decide to make a sentient robot head one fine day?
-
-
-
-
-
-> [!NOTE]
-> GUMI (Megpoid) © INTERNET Co., Ltd.
-> This is a non-commercial fan project. Please review the official [copyright](https://ssw.co.jp) guidelines for details.
-
-> [!NOTE]
-> **Blue:** Useful information that users should know, even when skimming.
-
-> [!TIP]
-> **Green:** Helpful advice for doing things better or more easily.
+1. I love vocaloids which are vocal synths, aka robots. so it was meant to be...
+2. I saw a cosplay online last year which I completely fell in love with. I actually 
+3. M̶y̶ ̶p̶a̶r̶e̶n̶t̶s̶ ̶a̶r̶e̶ ̶t̶o̶t̶a̶l̶l̶y̶ ̶a̶g̶a̶i̶n̶s̶t̶ ̶a̶n̶y̶t̶h̶i̶n̶g̶ ̶a̶n̶i̶m̶e̶-̶r̶e̶l̶a̶t̶e̶d̶ ̶f̶o̶r̶ ̶b̶a̶s̶e̶l̶e̶s̶s̶ ̶r̶e̶a̶s̶o̶n̶s̶,̶ ̶s̶o̶ ̶c̶o̶n̶s̶i̶d̶e̶r̶ ̶t̶h̶i̶s̶ ̶m̶y̶ ̶1̶3̶-̶y̶e̶a̶r̶-̶o̶l̶d̶ ̶s̶e̶l̶f̶'̶s̶ ̶v̶e̶n̶g̶e̶a̶n̶c̶e̶ ̶f̶o̶r̶ ̶h̶a̶v̶i̶n̶g̶ ̶t̶o̶ ̶k̶e̶e̶p̶ ̶m̶y̶ ̶h̶o̶b̶b̶i̶e̶s̶ ̶u̶n̶d̶e̶r̶c̶o̶v̶e̶r̶.
 
 > [!IMPORTANT]
-> **Purple:** Key information users need to know to achieve their goal.
-
-> [!WARNING]
-> **Yellow/Orange:** Urgent info that needs immediate user attention to avoid problems.
-
-> [!CAUTION]
-> **Red:** Advises about risks or negative outcomes of certain actions.
-
+> Thanks for reading!
